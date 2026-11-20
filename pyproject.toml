@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdlm-solver"
+version = "0.1.0"
+description = "Better parallel text generation from continuous diffusion language models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["torch>=2.2", "numpy>=1.24"]
+
+[project.optional-dependencies]
+models = ["transformers>=4.54,<5", "huggingface-hub>=0.24", "safetensors>=0.4", "omegaconf>=2.3", "einops>=0.8", "scipy>=1.10", "rotary-embedding-torch>=0.8"]
+dev = ["pytest>=8", "build", "ruff"]
+triton = ["triton>=3.0; sys_platform == 'linux'"]
+
+[project.scripts]
+cdlm-sample = "cdlm_solver.cli:main"
+cdlm-score = "cdlm_solver.evaluation:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cdlm_solver = ["configs/*.json", "configs/priors/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+

@@ -1,0 +1,4751 @@
+[
+  {
+    "n": 256,
+    "ppl": 255.749240710848,
+    "entropy": 4.372203822840065,
+    "rep4": 0.00028125000000000025,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_ddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 151.61245675027445,
+    "entropy": 4.342458713981943,
+    "rep4": 0.0008750000000000008,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_ddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 112.26531590607135,
+    "entropy": 4.3290775592358,
+    "rep4": 0.0009062500000000008,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_ddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 134.41419186832147,
+    "entropy": 4.30694790717192,
+    "rep4": 0.0006875000000000006,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_laddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 123.41893546456221,
+    "entropy": 4.326982223661075,
+    "rep4": 0.0008750000000000008,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.1,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_laddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 99.28799254481784,
+    "entropy": 4.316772857689623,
+    "rep4": 0.001062500000000001,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.05,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_laddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 182.09001312281106,
+    "entropy": 4.328920760130227,
+    "rep4": 0.00040625000000000036,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "higs",
+    "params": {
+      "w": 0.5,
+      "decay": 0.9,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_higs8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 122.9124022716281,
+    "entropy": 4.320080860391823,
+    "rep4": 0.0008125000000000007,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "higs",
+    "params": {
+      "w": 0.5,
+      "decay": 0.75,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_higs16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 94.76615003662359,
+    "entropy": 4.3092662063296965,
+    "rep4": 0.0010000000000000009,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "higs",
+    "params": {
+      "w": 0.5,
+      "decay": 0.75,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_higs32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 209.34458342928906,
+    "entropy": 4.363265667760487,
+    "rep4": 0.0003125000000000003,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm2m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 135.32064002185228,
+    "entropy": 4.3384190119944055,
+    "rep4": 0.0008125000000000007,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm2m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 104.47975017876004,
+    "entropy": 4.324053110637867,
+    "rep4": 0.0009062500000000008,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm2m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 211.28554332972888,
+    "entropy": 4.36767859451871,
+    "rep4": 0.0002187500000000002,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm3m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 140.59247161396098,
+    "entropy": 4.341989680410564,
+    "rep4": 0.0008125000000000007,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm3m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 107.30744326142329,
+    "entropy": 4.324586097112196,
+    "rep4": 0.0009062500000000008,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lflm1b_dpm3m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 40.77066261584711,
+    "entropy": 4.395266132441387,
+    "rep4": 0.0002187500000000002,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_lflm1b_inscriber8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 31.56886901626632,
+    "entropy": 4.390738992640238,
+    "rep4": 0.0004687500000000004,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_lflm1b_inscriber16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 29.500548631802705,
+    "entropy": 4.38606639048138,
+    "rep4": 0.0003125000000000003,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_lflm1b_inscriber32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 268.5143887761929,
+    "entropy": 5.5404179884570635,
+    "rep4": 0.00520705803134183,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_ddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 239.46523828560257,
+    "entropy": 5.688592825824825,
+    "rep4": 0.008164483349657204,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_ddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 126.06322192589211,
+    "entropy": 5.587918827399516,
+    "rep4": 0.016474351126346723,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_ddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 188.69728634052828,
+    "entropy": 5.585464242343242,
+    "rep4": 0.009212781586679729,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_laddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 114.3784137215505,
+    "entropy": 5.545169655811689,
+    "rep4": 0.015414575171400588,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.2,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_laddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 82.77472552127237,
+    "entropy": 5.502100648622514,
+    "rep4": 0.02225146914789422,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.1,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_laddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 139.12834684099857,
+    "entropy": 5.466180840409119,
+    "rep4": 0.011952130264446626,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "higs",
+    "params": {
+      "w": 2.0,
+      "decay": 0.75,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_higs8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 99.78742438249351,
+    "entropy": 5.4593207605807255,
+    "rep4": 0.01788611043095005,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "higs",
+    "params": {
+      "w": 1.0,
+      "decay": 0.9,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_higs16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 82.82260223636963,
+    "entropy": 5.475226666939058,
+    "rep4": 0.023081690744368267,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "higs",
+    "params": {
+      "w": 0.5,
+      "decay": 0.9,
+      "t0": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_higs32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 197.7242081131439,
+    "entropy": 5.5104659194490075,
+    "rep4": 0.00635482982370226,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm2m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 185.99919429422795,
+    "entropy": 5.6551828751272275,
+    "rep4": 0.00971780117531832,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm2m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 109.60885979706246,
+    "entropy": 5.562398972629454,
+    "rep4": 0.01824574559255632,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm2m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 208.66114018750835,
+    "entropy": 5.520499544593965,
+    "rep4": 0.0057005999020568136,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm3m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 200.10910270845315,
+    "entropy": 5.6627510589803265,
+    "rep4": 0.00927399608227229,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm3m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 112.60958558051611,
+    "entropy": 5.562301402251064,
+    "rep4": 0.01815009794319295,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_lfowt_dpm3m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 26.543880941574677,
+    "entropy": 5.597038792258781,
+    "rep4": 0.018123316601371207,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_lfowt_inscriber8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 18.815296534938113,
+    "entropy": 5.580491854484469,
+    "rep4": 0.03549292972575906,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "F0_lfowt_inscriber16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 17.38020550309759,
+    "entropy": 5.563530677471541,
+    "rep4": 0.043278648383937315,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "F0_lfowt_inscriber32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 149.61783540600558,
+    "entropy": 4.332062341616075,
+    "rep4": 0.00015625000000000014,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_ddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 110.45321941532455,
+    "entropy": 4.294031540807861,
+    "rep4": 0.00015625000000000014,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_ddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 106.33313666870633,
+    "entropy": 4.325436824947772,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_ddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 124.14144793400868,
+    "entropy": 4.300965173055047,
+    "rep4": 9.375000000000008e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_laddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 102.31017846479692,
+    "entropy": 4.334247198404167,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_laddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 78.7176728312426,
+    "entropy": 4.289233243298271,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "laddim",
+    "params": {
+      "eta": 0.4,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_laddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 130.45437687816616,
+    "entropy": 4.308487740176323,
+    "rep4": 9.375000000000008e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_mg8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 139.8467588571412,
+    "entropy": 4.396879869303039,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_mg16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 112.16200186536494,
+    "entropy": 4.362049106619577,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_mg32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 146.40790794832333,
+    "entropy": 4.335155821657953,
+    "rep4": 0.00018750000000000017,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm2m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 107.91681357460057,
+    "entropy": 4.293104799699621,
+    "rep4": 0.00015625000000000014,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm2m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 103.95558501380862,
+    "entropy": 4.324728764964769,
+    "rep4": 0.0002187500000000002,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm2m",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm2m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 145.33326023239405,
+    "entropy": 4.3357378941081555,
+    "rep4": 0.00018750000000000017,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm3m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 107.73351470759363,
+    "entropy": 4.292780848574882,
+    "rep4": 0.00015625000000000014,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm3m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 104.18922656123063,
+    "entropy": 4.324935980135471,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "dpm3m",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "F0_flmlm1b_dpm3m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 68.39232461629672,
+    "entropy": 4.360356797781965,
+    "rep4": 0.0001250000000000001,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmlm1b_inscriber8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 59.92972764012842,
+    "entropy": 4.367813752738334,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmlm1b_inscriber16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 53.8234740830125,
+    "entropy": 4.35763819308051,
+    "rep4": 6.250000000000006e-05,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmlm1b_inscriber32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 180.19083599226127,
+    "entropy": 5.340258175774601,
+    "rep4": 0.007177399608227235,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_ddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 130.47054972048724,
+    "entropy": 5.415773686474166,
+    "rep4": 0.0018555643976493766,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_ddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 83.3729291971272,
+    "entropy": 5.400867721218237,
+    "rep4": 0.016707731390793346,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_ddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 185.1693358882638,
+    "entropy": 5.341359708332612,
+    "rep4": 0.0011707272282076506,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_laddim8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 101.42904055686203,
+    "entropy": 5.275340887225917,
+    "rep4": 0.0026130937806072654,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_laddim16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 72.11870533279155,
+    "entropy": 5.251994424435438,
+    "rep4": 0.004487787708129295,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "laddim",
+    "params": {
+      "eta": 0.1,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_laddim32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 193.0801653233532,
+    "entropy": 5.384834071504237,
+    "rep4": 0.00114011998041137,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_mg8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 112.23973349597313,
+    "entropy": 5.328201506944116,
+    "rep4": 0.0022802399608227403,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_mg16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 75.0356931299982,
+    "entropy": 5.235028939522236,
+    "rep4": 0.004506917238001968,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "mg",
+    "params": {
+      "alpha": 1.0,
+      "beta": 0.2,
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_mg32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 213.09110178266977,
+    "entropy": 5.475853283966584,
+    "rep4": 0.0015150587659157806,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "F0_flmowt_dpm2m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 93.55470426193128,
+    "entropy": 5.388570232421415,
+    "rep4": 0.0147335639079334,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_dpm2m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 63.355838897640744,
+    "entropy": 5.280981498329889,
+    "rep4": 0.023536973555337907,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm2m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_dpm2m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 183.43034728408026,
+    "entropy": 5.434103536161125,
+    "rep4": 0.006683857737512249,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_dpm3m8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 79.59218734963775,
+    "entropy": 5.317824972106328,
+    "rep4": 0.01830313418217434,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_dpm3m16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 57.76928733221866,
+    "entropy": 5.2449165750506745,
+    "rep4": 0.02630692948090108,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "dpm3m",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "F0_flmowt_dpm3m32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 39.97800087495324,
+    "entropy": 5.216710245647192,
+    "rep4": 0.034226554848188054,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmowt_inscriber8_final"
+  },
+  {
+    "n": 256,
+    "ppl": 35.78073193854131,
+    "entropy": 5.212426672743037,
+    "rep4": 0.04267798114593535,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmowt_inscriber16_final"
+  },
+  {
+    "n": 256,
+    "ppl": 34.09927231257349,
+    "entropy": 5.2092115570817334,
+    "rep4": 0.05046369980411361,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "F0_flmowt_inscriber32_final"
+  },
+  {
+    "n": 256,
+    "ppl": 60.54091294058239,
+    "entropy": 5.438350277416163,
+    "rep4": 0.036678960577864836,
+    "nfe": 128.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "N0_lfowt_native128"
+  },
+  {
+    "n": 256,
+    "ppl": 38.596297324667546,
+    "entropy": 5.292276037571415,
+    "rep4": 0.08384855533790403,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T1.0"
+  },
+  {
+    "n": 256,
+    "ppl": 101.09466111759151,
+    "entropy": 5.582852811056572,
+    "rep4": 0.004399791870714994,
+    "nfe": 128.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "N0_flmowt_native128"
+  },
+  {
+    "n": 128,
+    "ppl": 61.51099103398332,
+    "entropy": 5.337072506113435,
+    "rep4": 0.01807357982370226,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "N0_flmowt_native1024"
+  },
+  {
+    "n": 256,
+    "ppl": 64.31800615370175,
+    "entropy": 4.402140035568976,
+    "rep4": 0.0005312500000000005,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 39.41762548909448,
+    "entropy": 4.394691369909282,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 34.784760091662505,
+    "entropy": 4.387889847049482,
+    "rep4": 0.00037500000000000033,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 43.30272741181434,
+    "entropy": 4.396476059824058,
+    "rep4": 0.0002187500000000002,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 32.099423614575905,
+    "entropy": 4.392228323709405,
+    "rep4": 0.0004687500000000004,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 30.257928377358574,
+    "entropy": 4.387604137354374,
+    "rep4": 0.0004375000000000004,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 59.88287370408354,
+    "entropy": 4.3906029430581395,
+    "rep4": 9.375000000000008e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 46.83678639767563,
+    "entropy": 4.393877446425577,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 42.27501214469403,
+    "entropy": 4.393764284319884,
+    "rep4": 0.00015625000000000014,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 19.39700640154997,
+    "entropy": 3.766543411525814,
+    "rep4": 0.022312500000000013,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 13.884152510634589,
+    "entropy": 3.709428013161623,
+    "rep4": 0.04706250000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 12.779852966550195,
+    "entropy": 3.712615527038806,
+    "rep4": 0.055218750000000004,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 31.29294820206455,
+    "entropy": 4.365931238394868,
+    "rep4": 0.00028125000000000025,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 22.88624801717773,
+    "entropy": 4.360912923328886,
+    "rep4": 0.0003437500000000003,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 21.81091264499401,
+    "entropy": 4.362410609614988,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 47.608797795137896,
+    "entropy": 4.38011938747743,
+    "rep4": 0.0002187500000000002,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 42.63907098108261,
+    "entropy": 4.360523851256374,
+    "rep4": 0.0003125000000000003,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 41.66797535698937,
+    "entropy": 4.360217798407868,
+    "rep4": 0.0005937500000000005,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 51.354262244506025,
+    "entropy": 4.37549755012916,
+    "rep4": 0.0003125000000000003,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 37.772971035833876,
+    "entropy": 4.387817557788362,
+    "rep4": 0.0003437500000000003,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 34.06881926356169,
+    "entropy": 4.382102110702491,
+    "rep4": 0.0005000000000000004,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 50.303254550637355,
+    "entropy": 4.391771489540885,
+    "rep4": 0.0001250000000000001,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_lflm1b_8_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 32.48157896033485,
+    "entropy": 4.392532245538,
+    "rep4": 0.00018750000000000017,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_lflm1b_16_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 30.16098168545931,
+    "entropy": 4.39697892401091,
+    "rep4": 0.0003125000000000003,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_lflm1b_32_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 199.9512826533051,
+    "entropy": 4.41848084761863,
+    "rep4": 6.250000000000006e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_lflm1b_8_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 79.01893431393552,
+    "entropy": 4.4224350122678,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_lflm1b_16_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 36.46166720535007,
+    "entropy": 4.412571035802219,
+    "rep4": 0.00015625000000000014,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_lflm1b_32_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 35.06564100307675,
+    "entropy": 5.587400623937066,
+    "rep4": 0.014324191968658181,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 31.272555929231903,
+    "entropy": 5.5873834314220465,
+    "rep4": 0.017342831782566112,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.6,
+      "kappa": 1.0
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 26.66979049261906,
+    "entropy": 5.586809723359133,
+    "rep4": 0.02061398139079333,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.65,
+      "kappa": 0.9
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 27.96823883180175,
+    "entropy": 5.606699433622791,
+    "rep4": 0.01656234696376102,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 20.154998356153346,
+    "entropy": 5.590138073700055,
+    "rep4": 0.030480992899118514,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 18.688477768394254,
+    "entropy": 5.575211132049123,
+    "rep4": 0.03620454823702253,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 46.757608189295816,
+    "entropy": 5.617628992591267,
+    "rep4": 0.00962597943192948,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 0.0,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 27.79823797625803,
+    "entropy": 5.582254939629157,
+    "rep4": 0.01798940989226249,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.0
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 23.865925794812647,
+    "entropy": 5.581135682895344,
+    "rep4": 0.02090092433888345,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.0
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_noWithdrawal"
+  },
+  {
+    "n": 256,
+    "ppl": 4.8892868484474095,
+    "entropy": 1.939864539020047,
+    "rep4": 0.7976133998530852,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 2.64298438848511,
+    "entropy": 2.326225698739236,
+    "rep4": 0.8159241858472086,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 2.337803908987471,
+    "entropy": 2.460398009807671,
+    "rep4": 0.8217166074926543,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 26.15213500171898,
+    "entropy": 5.511639578660228,
+    "rep4": 0.022025740695396673,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 17.85612646708924,
+    "entropy": 5.522822102494558,
+    "rep4": 0.039862114348677764,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 15.920621870254381,
+    "entropy": 5.502881243369596,
+    "rep4": 0.045512977473065624,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 37.81283036500868,
+    "entropy": 5.556876780416042,
+    "rep4": 0.020602503672869733,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 26.93873882817631,
+    "entropy": 5.512312515597669,
+    "rep4": 0.04145751714005877,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 27.37327944803007,
+    "entropy": 5.502857614929775,
+    "rep4": 0.03879468658178257,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "sc": "off"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_noDraft"
+  },
+  {
+    "n": 256,
+    "ppl": 35.936020870574225,
+    "entropy": 5.543773363498369,
+    "rep4": 0.015093199069539669,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 27.18021662171636,
+    "entropy": 5.481173774202149,
+    "rep4": 0.022266772771792363,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 22.69211582001557,
+    "entropy": 5.480086837728521,
+    "rep4": 0.02546905607247796,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 45.88914636854125,
+    "entropy": 5.514646229366772,
+    "rep4": 0.009365817825661121,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_lfowt_8_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 20.499295618375744,
+    "entropy": 5.579266300891198,
+    "rep4": 0.019106574436826645,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0
+    },
+    "grid": "authors",
+    "experiment": "E_lfowt_16_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 17.883484128085225,
+    "entropy": 5.575457277617715,
+    "rep4": 0.027944417238001965,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9
+    },
+    "grid": "authors",
+    "experiment": "E_lfowt_32_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 169.97991500424814,
+    "entropy": 4.844430100602924,
+    "rep4": 0.02909218903036239,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_lfowt_8_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 80.8184760073923,
+    "entropy": 5.432339156274769,
+    "rep4": 0.03112757100881489,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0
+    },
+    "grid": "uniform",
+    "experiment": "E_lfowt_16_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 37.47203504465092,
+    "entropy": 5.503404309480386,
+    "rep4": 0.04159524975514202,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9
+    },
+    "grid": "uniform",
+    "experiment": "E_lfowt_32_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 107.71523914531787,
+    "entropy": 4.3659626279574955,
+    "rep4": 0.00015625000000000014,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_8_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 99.2184475627404,
+    "entropy": 4.38885219835711,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_16_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 100.30730331613115,
+    "entropy": 4.3733913467455,
+    "rep4": 0.00015625000000000014,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_32_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 76.91030157925458,
+    "entropy": 4.369263343346111,
+    "rep4": 0.00018750000000000017,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_8_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 64.92015485797079,
+    "entropy": 4.3741832205734,
+    "rep4": 0.0,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_16_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 57.51532834489512,
+    "entropy": 4.361384952485789,
+    "rep4": 0.0001250000000000001,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_32_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 40.57714230582642,
+    "entropy": 4.044996048495964,
+    "rep4": 0.0028125000000000025,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_8_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 32.736561449107114,
+    "entropy": 3.9940942240377915,
+    "rep4": 0.005375000000000005,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_16_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 29.213241881324816,
+    "entropy": 3.97002543743911,
+    "rep4": 0.008312500000000006,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_32_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 55.70434037571359,
+    "entropy": 4.298837994546949,
+    "rep4": 0.00028125000000000025,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_8_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 46.036452237404106,
+    "entropy": 4.297905797867291,
+    "rep4": 6.250000000000006e-05,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_16_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 41.711166563201566,
+    "entropy": 4.292177181378367,
+    "rep4": 6.250000000000006e-05,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_32_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 99.20361625594069,
+    "entropy": 4.362020964340916,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_8_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 97.06202175484566,
+    "entropy": 4.394359257521016,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_16_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 90.54699220759558,
+    "entropy": 4.355897471600965,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmlm1b_32_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 192.2601174683064,
+    "entropy": 4.434313905893621,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmlm1b_8_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 117.1437433251849,
+    "entropy": 4.413019315426586,
+    "rep4": 3.125000000000003e-05,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmlm1b_16_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 94.00829569930984,
+    "entropy": 4.366516393050498,
+    "rep4": 0.0,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmlm1b_32_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 167.73172638162202,
+    "entropy": 4.361539184261195,
+    "rep4": 0.0,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmlm1b_8_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 122.86889177258027,
+    "entropy": 4.365810218172814,
+    "rep4": 0.0,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.5,
+      "T": 0.7,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmlm1b_16_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 94.50804155758945,
+    "entropy": 4.310753529152633,
+    "rep4": 0.0,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 2.0,
+      "T": 0.8,
+      "win": [
+        0.136,
+        1.29
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmlm1b_32_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 64.49607848920907,
+    "entropy": 5.33369765296531,
+    "rep4": 0.018678072967678754,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_8_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 59.07579112624611,
+    "entropy": 5.307619376780117,
+    "rep4": 0.022239991429970622,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_16_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 66.29272320403116,
+    "entropy": 5.356172876067422,
+    "rep4": 0.020311734818805098,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.0,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_32_noLead"
+  },
+  {
+    "n": 256,
+    "ppl": 43.89392208577649,
+    "entropy": 5.186645714354345,
+    "rep4": 0.03216439152791381,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_8_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 37.388142511534454,
+    "entropy": 5.174923224376364,
+    "rep4": 0.04025618266405485,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_16_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 34.916619209480004,
+    "entropy": 5.164272833363302,
+    "rep4": 0.048210241185112634,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "ordinary": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_32_ordinary"
+  },
+  {
+    "n": 256,
+    "ppl": 18.65637777877217,
+    "entropy": 4.444176066841704,
+    "rep4": 0.10712536728697356,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_8_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 16.7200101531436,
+    "entropy": 4.557900215350663,
+    "rep4": 0.1175624387855044,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_16_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 16.101608012044633,
+    "entropy": 4.6121115653398554,
+    "rep4": 0.12491965597453478,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "no_comp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_32_noProjection"
+  },
+  {
+    "n": 256,
+    "ppl": 35.50875514162793,
+    "entropy": 5.131996106713798,
+    "rep4": 0.037681347943192944,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_8_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 32.95846608576981,
+    "entropy": 5.158321220194057,
+    "rep4": 0.04503091332027424,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_16_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 31.596016730555505,
+    "entropy": 5.1679566072359,
+    "rep4": 0.052166227962781586,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "copy_only": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_32_copyOnly"
+  },
+  {
+    "n": 256,
+    "ppl": 55.42074160676602,
+    "entropy": 5.026397792204048,
+    "rep4": 0.03063020323212537,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_8_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 49.48285628055594,
+    "entropy": 4.971494141736638,
+    "rep4": 0.03921936214495593,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_16_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 49.246887796832134,
+    "entropy": 4.914255141173628,
+    "rep4": 0.043358992409402546,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ],
+      "method_native": true,
+      "clamp": true
+    },
+    "grid": "window",
+    "experiment": "E_flmowt_32_clamping"
+  },
+  {
+    "n": 256,
+    "ppl": 306.66466506236407,
+    "entropy": 5.629449534774446,
+    "rep4": 0.0007690071008814949,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmowt_8_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 169.19096409372253,
+    "entropy": 5.652726326737039,
+    "rep4": 0.0014385406464250852,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmowt_16_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 123.41441303493681,
+    "entropy": 5.649946524393779,
+    "rep4": 0.0026322233104799364,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "authors",
+    "experiment": "E_flmowt_32_authorsGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 115.5165717889962,
+    "entropy": 5.270491559975438,
+    "rep4": 0.012108992409402553,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.8,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmowt_8_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 65.82970936157146,
+    "entropy": 5.287451644350851,
+    "rep4": 0.026134763712047013,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.9,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmowt_16_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 50.29635790310054,
+    "entropy": 5.27287210889963,
+    "rep4": 0.037807602840352596,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "flm_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 1.0,
+      "win": [
+        -0.12479188279528636,
+        1.6539686715968793
+      ]
+    },
+    "grid": "uniform",
+    "experiment": "E_flmowt_32_uniformGrid"
+  },
+  {
+    "n": 256,
+    "ppl": 53.41349901638522,
+    "entropy": 4.365468767040797,
+    "rep4": 0.00015625000000000014,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 38.27801392994431,
+    "entropy": 4.359334666598065,
+    "rep4": 0.0004375000000000004,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 35.53807444915472,
+    "entropy": 4.3610551573784235,
+    "rep4": 0.0005937500000000005,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 47.886241723318705,
+    "entropy": 4.356201277846388,
+    "rep4": 0.0001250000000000001,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 33.64663997313624,
+    "entropy": 4.3254752762165385,
+    "rep4": 0.0003437500000000003,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 30.909192200750596,
+    "entropy": 4.323299774695899,
+    "rep4": 0.0005312500000000005,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 44.9226616829444,
+    "entropy": 4.355845528439994,
+    "rep4": 0.00018750000000000017,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 29.84062189247126,
+    "entropy": 4.346060632801162,
+    "rep4": 0.00040625000000000036,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 28.175742147756324,
+    "entropy": 4.340700989325875,
+    "rep4": 0.0005937500000000005,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 40.389785172598046,
+    "entropy": 4.394543913754715,
+    "rep4": 0.0002187500000000002,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 31.715906082971358,
+    "entropy": 4.386323309975324,
+    "rep4": 0.00015625000000000014,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 30.31283970421189,
+    "entropy": 4.379130898928239,
+    "rep4": 0.00046875,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 76.39888023504028,
+    "entropy": 4.366521665311534,
+    "rep4": 0.0001250000000000001,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 172.54811872269642,
+    "entropy": 4.337647119070357,
+    "rep4": 0.0,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 150.97287825454598,
+    "entropy": 4.317823151473132,
+    "rep4": 0.00018750000000000017,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 61.523880953946936,
+    "entropy": 4.385471130086206,
+    "rep4": 0.00040625000000000036,
+    "nfe": 4.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "win": [
+        -3.314780021330647,
+        -1.964396803346398
+      ],
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_8_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 40.022625903457744,
+    "entropy": 4.382183768600287,
+    "rep4": 0.0004687500000000004,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_16_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 35.261865801030076,
+    "entropy": 4.364005251003025,
+    "rep4": 0.00040625000000000036,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lflm1b_32_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 43.12663791633138,
+    "entropy": 5.53365663457579,
+    "rep4": 0.020036269588638588,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 23.769872996629164,
+    "entropy": 5.520777783799902,
+    "rep4": 0.03305582761998041,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 19.836772199914677,
+    "entropy": 5.515868519889283,
+    "rep4": 0.04017583863858962,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "hint": "raw"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_raw"
+  },
+  {
+    "n": 256,
+    "ppl": 56.77176221852761,
+    "entropy": 5.287898655317088,
+    "rep4": 0.025262457149853087,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 36.457349310685665,
+    "entropy": 5.340571691930524,
+    "rep4": 0.04332838516160627,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 28.745182680581703,
+    "entropy": 5.268922286068002,
+    "rep4": 0.07190025097943194,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "hint": "temp"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_temp"
+  },
+  {
+    "n": 256,
+    "ppl": 57.819307646709355,
+    "entropy": 5.1964957606883395,
+    "rep4": 0.03922318805093046,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 33.26726556796693,
+    "entropy": 5.2648645190043055,
+    "rep4": 0.06310831904995103,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 25.377452792468812,
+    "entropy": 5.1600562377928085,
+    "rep4": 0.10302017017629775,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "hint": "tilt"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_tilt"
+  },
+  {
+    "n": 256,
+    "ppl": 30.28093238522984,
+    "entropy": 5.581036982780984,
+    "rep4": 0.013780913320274243,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 21.630062208379407,
+    "entropy": 5.50854446112015,
+    "rep4": 0.024723004407443683,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 19.411534402074512,
+    "entropy": 5.464847537273361,
+    "rep4": 0.03144512120470127,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "hint": "hard"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_hard"
+  },
+  {
+    "n": 256,
+    "ppl": 62.93524059363238,
+    "entropy": 5.594974625330856,
+    "rep4": 0.011144864103819789,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 169.93581828939196,
+    "entropy": 5.392474414865287,
+    "rep4": 0.010991827864838401,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 207.64988888318905,
+    "entropy": 5.548449028114232,
+    "rep4": 0.024501101860920665,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "hint": "q"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_q"
+  },
+  {
+    "n": 256,
+    "ppl": 52.94402757444708,
+    "entropy": 5.575411403969869,
+    "rep4": 0.0145575722331048,
+    "nfe": 4.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.5,
+      "T": 0.4,
+      "kappa": 1.5,
+      "win": [
+        -3.542840066888524,
+        -1.9055941788417723
+      ],
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_8_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 26.999641837398336,
+    "entropy": 5.561370567418976,
+    "rep4": 0.032172043339862885,
+    "nfe": 8.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_16_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 19.022745535055304,
+    "entropy": 5.520789005659644,
+    "rep4": 0.05055934745347698,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "sc": "same"
+    },
+    "grid": "window",
+    "experiment": "E_lfowt_32_draft_sameState"
+  },
+  {
+    "n": 256,
+    "ppl": 16.695322684564587,
+    "entropy": 5.5107590284431,
+    "rep4": 0.06385819662095985,
+    "nfe": 64.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lfowt_ins64_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 16.919784724372693,
+    "entropy": 5.444015233248158,
+    "rep4": 0.08499632713026445,
+    "nfe": 128.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lfowt_ins128_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 17.556809523022242,
+    "entropy": 5.361107697932244,
+    "rep4": 0.1110583986287953,
+    "nfe": 256.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.9,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lfowt_ins256_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 29.053861603898355,
+    "entropy": 4.388199391298017,
+    "rep4": 0.00037500000000000033,
+    "nfe": 64.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lflm1b_ins64_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 28.485436721366863,
+    "entropy": 4.3891083524332295,
+    "rep4": 0.0005625000000000005,
+    "nfe": 128.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lflm1b_ins128_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 28.23313391981369,
+    "entropy": 4.390214979244325,
+    "rep4": 0.0006875000000000006,
+    "nfe": 256.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E7_lflm1b_ins256_from32"
+  },
+  {
+    "n": 256,
+    "ppl": 27.79823797625803,
+    "entropy": 5.582254939629157,
+    "rep4": 0.01798940989226249,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.0,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k0.0"
+  },
+  {
+    "n": 256,
+    "ppl": 24.35696670168263,
+    "entropy": 5.587409306703871,
+    "rep4": 0.02066371816846229,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.25,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k0.25"
+  },
+  {
+    "n": 256,
+    "ppl": 21.46345654888331,
+    "entropy": 5.592506108431516,
+    "rep4": 0.024187377571008813,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.5,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k0.5"
+  },
+  {
+    "n": 256,
+    "ppl": 19.76318318409587,
+    "entropy": 5.591958493185505,
+    "rep4": 0.029096014936336928,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 0.75,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k0.75"
+  },
+  {
+    "n": 256,
+    "ppl": 18.815296534938113,
+    "entropy": 5.580491854484469,
+    "rep4": 0.03549292972575906,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.0,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k1.0"
+  },
+  {
+    "n": 256,
+    "ppl": 18.47885543208899,
+    "entropy": 5.556256027872433,
+    "rep4": 0.04566601371204701,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.6,
+      "kappa": 1.25,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins16_k1.25"
+  },
+  {
+    "n": 256,
+    "ppl": 23.865925794812647,
+    "entropy": 5.581135682895344,
+    "rep4": 0.02090092433888345,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.0,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k0.0"
+  },
+  {
+    "n": 256,
+    "ppl": 21.09518979218586,
+    "entropy": 5.58465347965188,
+    "rep4": 0.024665615817825663,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.25,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k0.25"
+  },
+  {
+    "n": 256,
+    "ppl": 19.00631175357049,
+    "entropy": 5.5823044778448505,
+    "rep4": 0.02980380754162586,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.5,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k0.5"
+  },
+  {
+    "n": 256,
+    "ppl": 17.839789419201516,
+    "entropy": 5.573870482552779,
+    "rep4": 0.03680138956904996,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 0.75,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k0.75"
+  },
+  {
+    "n": 256,
+    "ppl": 17.108158756890003,
+    "entropy": 5.551350808467967,
+    "rep4": 0.047024210333006855,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 1.0,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k1.0"
+  },
+  {
+    "n": 256,
+    "ppl": 17.08037862468713,
+    "entropy": 5.503186581776598,
+    "rep4": 0.06154734941234084,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 1.0,
+      "T": 0.65,
+      "kappa": 1.25,
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lfowt_ins32_k1.25"
+  },
+  {
+    "n": 256,
+    "ppl": 2.979070349863642,
+    "entropy": 1.4061596053839311,
+    "rep4": 0.8563142752203722,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.55
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.55"
+  },
+  {
+    "n": 256,
+    "ppl": 2.7520568351105963,
+    "entropy": 1.4555559926875508,
+    "rep4": 0.8500283117042116,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.6
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.6"
+  },
+  {
+    "n": 256,
+    "ppl": 2.5241708276451478,
+    "entropy": 1.5162166230223244,
+    "rep4": 0.8477021608716945,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.65
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.65"
+  },
+  {
+    "n": 256,
+    "ppl": 2.398217397741573,
+    "entropy": 1.8148596576006732,
+    "rep4": 0.8219499877571008,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.7
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.7"
+  },
+  {
+    "n": 256,
+    "ppl": 4.515293530248593,
+    "entropy": 3.3023384878290685,
+    "rep4": 0.5434928991185113,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.8"
+  },
+  {
+    "n": 256,
+    "ppl": 16.718097140502405,
+    "entropy": 4.755947266380927,
+    "rep4": 0.18525801909892264,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_owt",
+    "method": "ddim",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lfowt_native1024_T0.9"
+  },
+  {
+    "n": 256,
+    "ppl": 46.83678639767563,
+    "entropy": 4.393877446425577,
+    "rep4": 0.0001250000000000001,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k0.0"
+  },
+  {
+    "n": 256,
+    "ppl": 42.81026941717733,
+    "entropy": 4.394645814242223,
+    "rep4": 0.00018750000000000017,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.25,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k0.25"
+  },
+  {
+    "n": 256,
+    "ppl": 39.27051565676792,
+    "entropy": 4.393646814174044,
+    "rep4": 0.00018750000000000017,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k0.5"
+  },
+  {
+    "n": 256,
+    "ppl": 36.57880685843047,
+    "entropy": 4.393515231699154,
+    "rep4": 0.00018750000000000017,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.75,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k0.75"
+  },
+  {
+    "n": 256,
+    "ppl": 34.558487114340444,
+    "entropy": 4.392576015972098,
+    "rep4": 0.00018750000000000017,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k1.0"
+  },
+  {
+    "n": 256,
+    "ppl": 32.31046017338789,
+    "entropy": 4.393655638890115,
+    "rep4": 0.00015625000000000014,
+    "nfe": 16.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.25,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins16_k1.25"
+  },
+  {
+    "n": 256,
+    "ppl": 42.27501214469403,
+    "entropy": 4.393764284319884,
+    "rep4": 0.00015625000000000014,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k0.0"
+  },
+  {
+    "n": 256,
+    "ppl": 38.834767789867264,
+    "entropy": 4.3967610630687926,
+    "rep4": 0.0002500000000000002,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.25,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k0.25"
+  },
+  {
+    "n": 256,
+    "ppl": 35.794575175957355,
+    "entropy": 4.393923799662351,
+    "rep4": 0.00028125000000000025,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.5,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k0.5"
+  },
+  {
+    "n": 256,
+    "ppl": 33.810992497607046,
+    "entropy": 4.393043549471925,
+    "rep4": 0.0001250000000000001,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 0.75,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k0.75"
+  },
+  {
+    "n": 256,
+    "ppl": 31.80815900446768,
+    "entropy": 4.39432857631288,
+    "rep4": 0.0002500000000000002,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.0,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k1.0"
+  },
+  {
+    "n": 256,
+    "ppl": 30.983644534211003,
+    "entropy": 4.397015939318375,
+    "rep4": 0.00037500000000000033,
+    "nfe": 32.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "cdlm_solver",
+    "params": {
+      "H": 0.75,
+      "T": 0.5,
+      "kappa": 1.25,
+      "win": [
+        -3.251553807627353,
+        -1.964396803346398
+      ],
+      "span": "auto"
+    },
+    "grid": "window",
+    "experiment": "E10_lflm1b_ins32_k1.25"
+  },
+  {
+    "n": 256,
+    "ppl": 23.217630817773795,
+    "entropy": 3.935229147715134,
+    "rep4": 0.015906250000000007,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.55
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.55"
+  },
+  {
+    "n": 256,
+    "ppl": 25.56348289805618,
+    "entropy": 3.991049232072752,
+    "rep4": 0.012093750000000006,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.6
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.6"
+  },
+  {
+    "n": 256,
+    "ppl": 28.015246637133632,
+    "entropy": 4.036140162098343,
+    "rep4": 0.009968750000000005,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.65
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.65"
+  },
+  {
+    "n": 256,
+    "ppl": 30.63254758420319,
+    "entropy": 4.079340872040111,
+    "rep4": 0.0069062500000000035,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.7
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.7"
+  },
+  {
+    "n": 256,
+    "ppl": 39.19327271077116,
+    "entropy": 4.161745430645347,
+    "rep4": 0.0038437500000000025,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.8
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.8"
+  },
+  {
+    "n": 256,
+    "ppl": 52.91102727780981,
+    "entropy": 4.234079899071147,
+    "rep4": 0.0025312500000000022,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 0.9
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T0.9"
+  },
+  {
+    "n": 256,
+    "ppl": 73.02850633121348,
+    "entropy": 4.299873111090845,
+    "rep4": 0.0017812500000000016,
+    "nfe": 1024.0,
+    "seed": 26470000,
+    "setting": "lf_lm1b",
+    "method": "ddim",
+    "params": {
+      "T": 1.0
+    },
+    "grid": "authors",
+    "experiment": "Z_E10_lflm1b_native1024_T1.0"
+  }
+]

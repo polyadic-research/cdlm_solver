@@ -1,0 +1,20 @@
+{
+  "config": {
+    "window": [
+      -3.314780021330647,
+      -1.964396803346398
+    ],
+    "lead": 1.0,
+    "temperature": 0.6,
+    "noise_withdrawal": 1.0,
+    "state_only": true,
+    "second_order": true,
+    "self_conditioning": true,
+    "project_final": false,
+    "history_span": null,
+    "tilt_scale": null
+  },
+  "composition": "lf_lm1b_composition.json",
+  "prior": "lf_lm1b.npz",
+  "num_inference_steps": 8
+}

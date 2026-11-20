@@ -1,0 +1,22 @@
+{
+  "config": {
+    "window": [
+      -0.4009589953434469,
+      1.3811920552337709
+    ],
+    "lead": 0.5,
+    "temperature": 0.6,
+    "noise_withdrawal": 1.2,
+    "state_only": true,
+    "self_conditioning": true,
+    "history_span": 0.11881007003848118,
+    "cutoff": null,
+    "tail_sampler": "ddim",
+    "tail_eta": 1,
+    "tail_noise": "untracked"
+  },
+  "composition": "internal_a_32_composition.json",
+  "prior": "internal_a.npz",
+  "num_inference_steps": 32,
+  "timesteps": null
+}

@@ -1,0 +1,20 @@
+{
+  "config": {
+    "window": [
+      -3.686078223782671,
+      -1.9055941788417723
+    ],
+    "lead": 1.0,
+    "temperature": 0.65,
+    "noise_withdrawal": 0.9,
+    "state_only": true,
+    "second_order": true,
+    "self_conditioning": true,
+    "project_final": false,
+    "history_span": 0.11869893632939324,
+    "tilt_scale": null
+  },
+  "composition": "lf_owt_composition.json",
+  "prior": "lf_owt.npz",
+  "num_inference_steps": 32
+}
