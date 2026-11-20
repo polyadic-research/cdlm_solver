@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cdlm-solver"
-version = "0.1.0"
+version = "0.2.0"
 description = "Better parallel text generation from continuous diffusion language models"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -19,6 +19,7 @@ triton = ["triton>=3.0; sys_platform == 'linux'"]
 [project.scripts]
 cdlm-sample = "cdlm_solver.cli:main"
 cdlm-score = "cdlm_solver.evaluation:main"
+cdlm-tune = "cdlm_solver.tune_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

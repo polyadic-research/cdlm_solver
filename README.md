@@ -74,6 +74,29 @@ tokens = result.tokens
 
 `step` returns the updated continuous state, the current predicted embedding, and the next draft. The final step returns token IDs. A fresh sampling run resets the history and draft.
 
+## Find settings automatically
+
+`autotune` measures a model's commitment window and calibration data, searches decoding parameters, and saves a ready-to-use recipe for each call budget. It compares window-only generation with a short completion tail and reuses calibration across budgets.
+
+```python
+from cdlm_solver import autotune
+
+result = autotune(
+    adapter,
+    tokenizer=tokenizer,
+    model_id="my-model/checkpoint-100000",
+    num_inference_steps=[8, 16, 32],
+    candidates_per_budget=24,
+    samples_per_candidate=64,
+    entropy_min=5.4,
+    self_conditioning=True,
+    output_dir="recipes/my_model",
+)
+tokens = result.for_steps(16).sample(adapter, noise, seed=42)
+```
+
+The search selects the lowest Gen-PPL among candidates meeting your entropy target and optional Rep4 limit, then evaluates the selected recipe on fresh seeds. Repeat the call to resume an interrupted search. Paper models also have a `cdlm-tune` command. See [automatic tuning](docs/autotuning.md) for scoring, search budgets, and loading the result.
+
 ## Paper experiments
 
 [Reproduction instructions](docs/reproduction.md) cover the frozen settings, evaluation protocol, baselines, ablations, and runtime measurements. The recorded LF/FLM experiment results are in [paper_results.json](docs/paper_results.json).

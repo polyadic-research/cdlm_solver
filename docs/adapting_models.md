@@ -8,6 +8,8 @@ Pass the actual clean embedding matrix, including its trained scale. Token IDs, 
 
 ## Choose a recipe
 
+Use [`autotune`](autotuning.md) to run the measurements and parameter search below automatically. It exports a complete recipe, including the grid and initialization data.
+
 1. Run the native sampler and locate the interval where token decisions form. Use that interval as the sampling window. Window values are model coordinates, so an LF window should not be copied to a differently scaled embedding model.
 2. Estimate the initial prior with `estimate_prior` in `calibration.py`, or load an existing prior. Save the vector once and reuse it.
 3. Record native posterior composition with `calibrate_composition`. It produces entropy-indexed global-copy, local-copy, and repeated-bigram targets. Optional tokenizer-specific sets track sentence boundaries and frequent tokens. Set `config.composition` to this profile.

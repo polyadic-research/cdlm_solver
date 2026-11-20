@@ -1,5 +1,6 @@
 """Adapters for the paper's model families. Model weights live in their own repositories."""
 
+from contextlib import contextmanager
 import importlib.util
 import inspect
 import json
@@ -37,8 +38,26 @@ def _disable_autocast(obj, method, old):
     setattr(obj, method, types.MethodType(namespace[fn.__name__], obj))
 
 
+@contextmanager
+def _fp32_context(obj, method, old, *, enabled, owner):
+    if not enabled:
+        yield
+        return
+    original = getattr(obj, method)
+    was_probing = getattr(owner, "_probing_fp32", False)
+    _disable_autocast(obj, method, old)
+    owner._probing_fp32 = True
+    try:
+        yield
+    finally:
+        setattr(obj, method, original)
+        owner._probing_fp32 = was_probing
+
+
 class LangFlowAdapter(TokenEmbeddingAdapter):
     def __init__(self, model, *, precision="fp32"):
+        self.precision = precision
+        self.supports_self_conditioning = True
         model.eval().requires_grad_(False)
         device = next(model.parameters()).device
         if precision == "fp32":
@@ -89,6 +108,13 @@ class LangFlowAdapter(TokenEmbeddingAdapter):
         )
         self.model = model
         self.length = model.config.model_length
+        self._calibration_context = lambda: _fp32_context(
+            model.backbone,
+            "forward_from_embed" if hasattr(model.backbone, "forward_from_embed") else "forward",
+            "with torch.autocast(device_type='cuda', dtype=torch.bfloat16):",
+            enabled=precision != "fp32",
+            owner=self,
+        )
 
     @classmethod
     def from_pretrained(
@@ -130,6 +156,8 @@ class LangFlowAdapter(TokenEmbeddingAdapter):
 
 class FLMAdapter(TokenEmbeddingAdapter):
     def __init__(self, network, tau_to_t, t_to_tau, *, vocab_size, length=1024, precision="fp32"):
+        self.precision = precision
+        self.supports_self_conditioning = False
         network.eval().requires_grad_(False)
         device = next(network.parameters()).device
         if precision == "fp32":
@@ -143,7 +171,16 @@ class FLMAdapter(TokenEmbeddingAdapter):
             t = 1 / (1 + np.exp(-lam))
             tau = float(np.clip(t_to_tau(np.array([t]))[0], 0, 1))
             label = torch.full((len(z),), tau, device=z.device, dtype=torch.float32)
-            out = network(z, label, None, **({"use_jvp_attn": True} if precision == "fp32" else {}))
+            out = network(
+                z,
+                label,
+                None,
+                **(
+                    {"use_jvp_attn": True}
+                    if precision == "fp32" or getattr(self, "_probing_fp32", False)
+                    else {}
+                ),
+            )
             return torch.log_softmax(30 * torch.tanh(out.float() / 30), -1)
 
         def grid(n):
@@ -159,6 +196,13 @@ class FLMAdapter(TokenEmbeddingAdapter):
         )
         self.model, self.length = network, length
         self.tau_to_t, self.t_to_tau = tau_to_t, t_to_tau
+        self._calibration_context = lambda: _fp32_context(
+            network,
+            "forward",
+            "with torch.amp.autocast(device_type=x.device.type, dtype=torch.bfloat16):",
+            enabled=precision != "fp32",
+            owner=self,
+        )
 
     @classmethod
     def from_pretrained(
@@ -200,6 +244,9 @@ class InternalAAdapter(TokenEmbeddingAdapter):
     """LangFlow-derived embedding model; the paper uses a 192-dimensional codebook."""
 
     def __init__(self, model, *, draft_mode="native", precision="bf16"):
+        self.draft_mode = draft_mode
+        self.precision = precision
+        self.supports_self_conditioning = True
         model.eval().requires_grad_(False)
         device = next(model.parameters()).device
         if precision == "fp32":
@@ -234,6 +281,13 @@ class InternalAAdapter(TokenEmbeddingAdapter):
             predict, embedding, draft_fn=draft, c1_fn=c1, native_timesteps=grid, device=device
         )
         self.model, self.length = model, 1024
+        self._calibration_context = lambda: _fp32_context(
+            model,
+            "_denoise_logits",
+            "enabled=backbone_autocast_enabled,",
+            enabled=precision != "fp32",
+            owner=self,
+        )
 
     @classmethod
     def from_checkpoint(cls, checkpoint, *, loader, weights="ema", device="cuda", **kwargs):
@@ -250,6 +304,9 @@ class InternalBAdapter(TokenEmbeddingAdapter):
     """Plaid-derived model with a spherical token embedding (16 dimensions in the paper)."""
 
     def __init__(self, model, *, draft_mode="standard", precision="bf16"):
+        self.draft_mode = draft_mode
+        self.precision = precision
+        self.supports_self_conditioning = True
         model.eval().requires_grad_(False)
         device = next(model.parameters()).device
         if precision == "fp32":
@@ -276,6 +333,13 @@ class InternalBAdapter(TokenEmbeddingAdapter):
 
         super().__init__(predict, embedding, draft_fn=draft, native_timesteps=grid, device=device)
         self.model, self.length = model, 1024
+        self._calibration_context = lambda: _fp32_context(
+            model,
+            "_backbone_hidden",
+            "enabled=autocast_enabled,",
+            enabled=precision != "fp32",
+            owner=self,
+        )
 
     @classmethod
     def from_checkpoint(cls, checkpoint, *, loader, weights="ema", device="cuda", **kwargs):

@@ -1,6 +1,7 @@
 """Model adapters: logits, token embeddings, forward-noise schedule, and draft map."""
 
 from dataclasses import dataclass
+from contextlib import nullcontext
 import math
 from typing import Callable
 import torch
@@ -62,6 +63,7 @@ class TokenEmbeddingAdapter:
         mean_fn=None,
         native_timesteps=None,
         native_init=None,
+        calibration_context=None,
         device=None,
     ):
         self.predict_logits = predict_logits
@@ -82,6 +84,11 @@ class TokenEmbeddingAdapter:
         self._mean_fn = mean_fn
         self.native_timesteps = native_timesteps
         self._native_init = native_init
+        self._calibration_context = calibration_context
+
+    def calibration_context(self):
+        """Optional full-precision context for finite-difference window probes."""
+        return self._calibration_context() if self._calibration_context else nullcontext()
 
     def mean(self, probabilities):
         if self._mean_fn is not None:
